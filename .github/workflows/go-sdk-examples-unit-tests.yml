@@ -21,7 +21,7 @@ jobs:
         with:
           go-version-file: '${{ env.PROJECT_PATH }}go.mod'
       - name: Cache Go modules
-        uses: actions/cache@v3
+        uses: actions/cache@v4
         with:
           path: ~/go/pkg/mod
           key: ${{ runner.os }}-go-${{ hashFiles('code-example-tests/go/atlas-sdk/go.sum') }}
